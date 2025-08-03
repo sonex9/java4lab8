@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 1 - Fetch JSON</title>
+</head>
+<body>
+<button onclick="loadData()">Load User Info</button>
+<script>
+    function loadData() {
+        const url = '/java4_main_war_exploded/api/user-info';
+        fetch(url)
+            .then(response => response.json())
+            .then(data => {
+                console.log('Dữ liệu nhận được từ Server:');
+                console.log(data);
+            });
+    }
+</script>
+</body>
+</html>
